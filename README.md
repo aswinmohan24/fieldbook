@@ -24,13 +24,14 @@ The demonstration showcases visit creation, offline data persistence, automatic 
 
 <p align="center">
   <img width="230" src="https://github.com/user-attachments/assets/d3beb86c-89d1-417f-9ae8-f108076d0405" />
+  <img width="230" src="https://github.com/user-attachments/assets/43301bef-75c3-4366-9b5c-1633102537be" />
   <img width="230" src="https://github.com/user-attachments/assets/b8ff123d-121c-4ef0-904b-f709cc1db8a5" />
-  <img width="230" src="https://github.com/user-attachments/assets/08dcdf54-c7d4-4da6-9a03-ceee4600b030" />
+  
   
 </p>
 
 <p align="center">
-  <img width="230" src="https://github.com/user-attachments/assets/43301bef-75c3-4366-9b5c-1633102537be" />
+  <img width="230" src="https://github.com/user-attachments/assets/08dcdf54-c7d4-4da6-9a03-ceee4600b030" />
   <img width="230" src="https://github.com/user-attachments/assets/2421ae9f-84f4-473a-acef-43162165a61f" />
 </p>
 

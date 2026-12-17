@@ -122,10 +122,22 @@ getIt<MockApiAdapter>().serverErrorNextRequest = true;
 
 These flags affect the next mock request only.
 
-## Demo
+## App Download & Demo
 
+- **Android APK:** [Download FieldBook via AppSend](https://www.appsend.dev/i/3600f971-f866-43c1-b4c9-fa2a39b1999f)
+- **Screen Recording:** [Watch App Demonstration](https://drive.google.com/drive/u/0/folders/1m0yub3V0b5WDJB3E7O1QkhoOpmrdMkf2)
 
+The demonstration showcases visit creation, offline data persistence, automatic synchronization, and retry handling.
 
+## Screenshots
+
+<p align="center">
+ <img width="1080" height="2400" alt="Screenshot_2026-12-17-20-55-43-296_com example fieldbook" src="https://github.com/user-attachments/assets/08dcdf54-c7d4-4da6-9a03-ceee4600b030" />
+<img width="1080" height="2400" alt="Screenshot_2026-12-17-20-55-24-215_com example fieldbook" src="https://github.com/user-attachments/assets/d3beb86c-89d1-417f-9ae8-f108076d0405" />
+<img width="1080" height="2400" alt="Screenshot_2026-12-17-20-55-21-932_com example fieldbook" src="https://github.com/user-attachments/assets/b8ff123d-121c-4ef0-904b-f709cc1db8a5" />
+<img width="1080" height="2400" alt="Screenshot_2026-12-17-20-51-52-359_com example fieldbook" src="https://github.com/user-attachments/assets/43301bef-75c3-4366-9b5c-1633102537be" />
+<img width="1080" height="2400" alt="Screenshot_2026-12-17-20-51-48-210_com example fieldbook" src="https://github.com/user-attachments/assets/2421ae9f-84f4-473a-acef-43162165a61f" />
+</p>
 
 
 ## Future Improvements
